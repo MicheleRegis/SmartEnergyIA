@@ -62,14 +62,6 @@ Criar este sistema de gestão energética foi uma experiência fascinante sobre 
 4. Utilize o botão "Análise IA" para obter recomendações personalizadas
 5. Monitore os alertas e tome ações corretivas quando necessário
 
-## 📊 Capturas de Tela
-
-*Dashboard principal com métricas consolidadas e gráficos de tendência*
-
-*Análise detalhada por unidade consumidora com comparativos mensais*
-
-*Sistema de alertas inteligentes com recomendações de ação*
-
 ## 🔮 Próximas Melhorias
 - [ ] Exportação de relatórios em PDF
 - [ ] Integração com sistemas SCADA
